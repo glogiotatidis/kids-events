@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T06:39:05+02:00",
+ "generated_at": "2027-01-02T06:39:38+02:00",
  "counts": {
-  "programs": 168,
-  "sessions": 870,
-  "sold_out": 28
+  "programs": 162,
+  "sessions": 857,
+  "sold_out": 32
  },
  "sources": [
   {
@@ -184,771 +184,6 @@
  ],
  "programs": [
   {
-   "id": "inst-snfcc-org-snf-run-first-run-2027",
-   "title": "SNF RUN: FIRST RUN 2027",
-   "category": "other",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/snf-run-first-run-2027/",
-   "source_url": "https://www.snfcc.org/event/snf-run-first-run-2027/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T00:04:00+02:00",
-     "end": "2027-01-01T02:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-01T00:04:00+02:00",
-     "end": "2027-01-01T02:04:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/12/SNF-RUN_26_WebSoMe_1_Website-banner-1560x670-1.png"
-  },
-  {
-   "id": "inst-snfcc-org-kpisn-2006-2016-katagrafontas-stigmes-tis-kataskeyis-4",
-   "title": "ΚΠΙΣΝ 2006-2016: Καταγράφοντας Στιγμές της Κατασκευής",
-   "category": "museum",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/kpisn-2006-2016-katagrafontas-stigmes-tis-kataskeyis-4/",
-   "source_url": "https://www.snfcc.org/event/kpisn-2006-2016-katagrafontas-stigmes-tis-kataskeyis-4/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T06:00:00+02:00",
-     "end": "2027-01-01T08:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2024/12/SNFCC_TIMELINE_200x200_V_2_WEB.jpg"
-  },
-  {
-   "id": "more-santa-claus-kingdom-2026-online-prosfora",
-   "title": "🎄 Santa Claus Kingdom 2026 - Online Προσφορά",
-   "category": "other",
-   "organizer": "",
-   "venue": "Μεσογειακές Εκθέσεις - MEC",
-   "address": "Μεσογειακές Εκθέσεις - MEC",
-   "area": "other",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "δεν αναφέρεται",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.more.com/gr-el/tickets/happenings/children/offer/festival/santa-claus-kingdom-2026-online-prosfora/",
-   "source_url": "https://www.more.com/gr-el/tickets/happenings/children/offer/festival/santa-claus-kingdom-2026-online-prosfora/",
-   "description": "Από τη λίστα παιδικών εκδηλώσεων του more.com.",
-   "tags": [],
-   "sessions": [
-    {
-     "start": "2027-01-01T10:00:00+02:00",
-     "end": "2027-01-01T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T10:00:00+02:00",
-     "end": "2027-01-02T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-03T10:00:00+02:00",
-     "end": "2027-01-03T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-04T10:00:00+02:00",
-     "end": "2027-01-04T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-05T10:00:00+02:00",
-     "end": "2027-01-05T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T10:00:00+02:00",
-     "end": "2027-01-06T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://www.more.com/getattachment/d1f32417-5c4f-4389-bd28-f97236b474b2/🎄-Santa-Claus-Kingdom-2026---Online-Προσφορα3b575.png"
-  },
-  {
-   "id": "christmas-odyssey-floisvos-2026",
-   "title": "\"Christmas Odyssey\" 2026-2027",
-   "category": "other",
-   "venue": "Μαρίνα Φλοίσβου",
-   "address": "Τροκαντερό, Παλαιό Φάληρο",
-   "area": "south",
-   "ages": {
-    "min": 6,
-    "max": 12,
-    "text": "6-12 ετών (σχολική βαθμίδα)",
-    "source": "inferred"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.artandlife.gr/athens/events/christmas_odyssey_2026_2027",
-   "source_url": "https://www.artandlife.gr/athens/events/christmas_odyssey_2026_2027",
-   "description": "Χριστουγεννιάτικη γιορτή με εγκαταστάσεις/δραστηριότητες στη Μαρίνα Φλοίσβου, καθημερινά 10:00-23:00 έως τις 9/1.",
-   "tags": [
-    "χριστούγεννα",
-    "υπαίθρια εκδήλωση"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T10:00:00+02:00",
-     "end": "2027-01-01T23:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:17:21+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T10:00:00+02:00",
-     "end": "2027-01-02T23:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:17:21+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://www.artandlife.gr/images/480x320/1026211.jpg",
-   "organizer": ""
-  },
-  {
-   "id": "inst-snfcc-org-makers-market",
-   "title": "Makers’ Market",
-   "category": "workshop",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/makers-market/",
-   "source_url": "https://www.snfcc.org/event/makers-market/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T11:00:00+02:00",
-     "end": "2027-01-01T13:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/10/XMAS26_MakersMarket_WebBanner.png"
-  },
-  {
-   "id": "xristougenniatiko-oneiro-tou-skroutz-asomaton-2026",
-   "title": "Το Χριστουγεννιάτικο Όνειρο του Σκρουτζ (5η χρονιά) – Χώρος Τέχνης Ασωμάτων",
-   "category": "theatre",
-   "venue": "Χώρος Τέχνης Ασωμάτων",
-   "address": "Αγίων Ασωμάτων 6, Θησείο",
-   "area": "athens-center",
-   "ages": {
-    "min": 6,
-    "max": null,
-    "text": "για παιδιά από 6+",
-    "source": "stated"
-   },
-   "price": {
-    "text": "15€ / 10€ (παιδικό)",
-    "min": 10,
-    "max": 15,
-    "free": false
-   },
-   "booking_url": "https://www.ticketservices.gr/event/to-xristougeniatiko-oneiro-tou-skroutz/?lang=el",
-   "source_url": "https://www.ticketservices.gr/event/to-xristougeniatiko-oneiro-tou-skroutz/?lang=el",
-   "description": "Παράσταση για όλη την οικογένεια (παιδιά από 6+), 5η χρονιά, βασισμένη στο βιβλίο του Καρόλου Ντίκενς «Μια Χριστουγεννιάτικη ιστορία» σε διασκευή/σκηνοθεσία Γιάννη Ρωμανού. 25-27/12/2026 & 1-3/1/2027, 12:00, διάρκεια 90'.",
-   "tags": [
-    "θέατρο",
-    "χριστούγεννα"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T12:00:00+02:00",
-     "end": "2027-01-01T13:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-21T08:37:55+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T12:00:00+02:00",
-     "end": "2027-01-02T13:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-21T08:37:55+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-03T12:00:00+02:00",
-     "end": "2027-01-03T13:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-21T08:37:55+02:00",
-     "note": ""
-    }
-   ],
-   "organizer": ""
-  },
-  {
-   "id": "inst-snfcc-org-agora-happenings-2026",
-   "title": "Agora Happenings",
-   "category": "workshop",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/agora-happenings-2026/",
-   "source_url": "https://www.snfcc.org/event/agora-happenings-2026/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T12:00:00+02:00",
-     "end": "2027-01-01T14:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/10/20260101-JKS_6487-copy.jpg"
-  },
-  {
-   "id": "more-o-koumos-tou-ai-basili",
-   "title": "Ο Κούμος του Αϊ-Βασίλη",
-   "category": "other",
-   "organizer": "",
-   "venue": "Κούμος",
-   "address": "Κούμος",
-   "area": "other",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "δεν αναφέρεται",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.more.com/gr-el/tickets/happenings/children/festival/o-koumos-tou-ai-basili/",
-   "source_url": "https://www.more.com/gr-el/tickets/happenings/children/festival/o-koumos-tou-ai-basili/",
-   "description": "Από τη λίστα παιδικών εκδηλώσεων του more.com.",
-   "tags": [],
-   "sessions": [
-    {
-     "start": "2027-01-01T16:00:00+02:00",
-     "end": "2027-01-01T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T16:00:00+02:00",
-     "end": "2027-01-02T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-03T16:00:00+02:00",
-     "end": "2027-01-03T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-04T16:00:00+02:00",
-     "end": "2027-01-04T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-05T19:00:00+02:00",
-     "end": "2027-01-05T21:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T16:00:00+02:00",
-     "end": "2027-01-06T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T16:00:00+02:00",
-     "end": "2027-01-06T22:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:25+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://www.more.com/getattachment/8f6636e5-23ca-482b-bea9-e102701fa09b/Ο-Κουμος-του-Αι-Βασιληa4263c40-fad5-46cd-9a11-fbbe.png"
-  },
-  {
-   "id": "inst-snfcc-org-360-pop-up-bar-ston-faro",
-   "title": "360° Pop-Up Bar στον Φάρο",
-   "category": "music",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/360-pop-up-bar-ston-faro/",
-   "source_url": "https://www.snfcc.org/event/360-pop-up-bar-ston-faro/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T17:00:00+02:00",
-     "end": "2027-01-01T19:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/10/POPUP26_WebSoMe_1_Website-Banner.png"
-  },
-  {
-   "id": "inst-snfcc-org-festival-fotistikon-egkatastaseon-dreamscape",
-   "title": "Φεστιβάλ Φωτιστικών Εγκαταστάσεων: Dreamscape",
-   "category": "museum",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/festival-fotistikon-egkatastaseon-dreamscape/",
-   "source_url": "https://www.snfcc.org/event/festival-fotistikon-egkatastaseon-dreamscape/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T17:00:00+02:00",
-     "end": "2027-01-01T19:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/11/ΚΠΙΣΝ_Dreamscape-του-Cedric-Le-Borgne_Light-Art-Collection-LAC_φωτο-Νίκος-Καρανικόλας-6.jpg"
-  },
-  {
-   "id": "circo-bonaccini-around-the-world-alimos",
-   "title": "Circo Bonaccini «Around the World» – Άλιμος",
-   "category": "other",
-   "venue": "Circo Bonaccini (μεγάλη τέντα), Λεωφόρος Αλίμου",
-   "address": "Λεωφόρος Αλίμου, διασταύρωση με την οδό Λαμίας, Άλιμος",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": 99,
-    "text": "οικογενειακή παράσταση για μικρούς και μεγάλους — δεν αναφέρεται ηλικία",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "13–20€ (πλάγια 13€ παιδικό / 15€ ενήλικες, κεντρική 15€/18€, θεωρεία 18€/20€)",
-    "min": 13,
-    "max": 20,
-    "free": false
-   },
-   "booking_url": "https://www.ticketservices.gr/event/circo-bonaccini-around-the-world-alimos?lang=el",
-   "source_url": "https://www.ticketservices.gr/event/circo-bonaccini-around-the-world-alimos?lang=el",
-   "description": "Ο «Γύρος του Κόσμου» του Ιουλίου Βερν σε τσίρκο: 25 καλλιτέχνες, αερόστατα, ακροβατικά και ζογκλερικά. 6/11/2026–10/1/2027. Δευ–Τετ 18:00, Παρ–Σάβ 18:00 & 20:30, Κυρ 11:30 & 18:00 (Πέμπτη ρεπό).",
-   "tags": [
-    "τσίρκο",
-    "οικογενειακή παράσταση"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T18:00:00+02:00",
-     "end": "2027-01-01T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-01T20:30:00+02:00",
-     "end": "2027-01-01T22:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T18:00:00+02:00",
-     "end": "2027-01-02T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-02T20:30:00+02:00",
-     "end": "2027-01-02T22:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-03T11:30:00+02:00",
-     "end": "2027-01-03T13:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-03T18:00:00+02:00",
-     "end": "2027-01-03T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-04T18:00:00+02:00",
-     "end": "2027-01-04T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-05T18:00:00+02:00",
-     "end": "2027-01-05T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T18:00:00+02:00",
-     "end": "2027-01-06T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-08T18:00:00+02:00",
-     "end": "2027-01-08T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-08T20:30:00+02:00",
-     "end": "2027-01-08T22:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-09T18:00:00+02:00",
-     "end": "2027-01-09T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-09T20:30:00+02:00",
-     "end": "2027-01-09T22:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-10T11:30:00+02:00",
-     "end": "2027-01-10T13:30:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-10T18:00:00+02:00",
-     "end": "2027-01-10T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-11-02T08:07:49+02:00",
-     "note": ""
-    }
-   ],
-   "organizer": ""
-  },
-  {
-   "id": "inst-snfcc-org-park-your-cinema-christmas-edition-2026",
-   "title": "Park Your Cinema: Christmas edition",
-   "category": "other",
-   "organizer": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "venue": "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)",
-   "address": "Λεωφ. Ανδρέα Συγγρού 364, Καλλιθέα",
-   "area": "south",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "",
-    "min": null,
-    "max": null,
-    "free": false
-   },
-   "booking_url": "https://www.snfcc.org/event/park-your-cinema-christmas-edition-2026/",
-   "source_url": "https://www.snfcc.org/event/park-your-cinema-christmas-edition-2026/",
-   "description": "Από την επίσημη σελίδα «Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)». Επιβεβαίωσε ώρα και διαθεσιμότητα στην πηγή.",
-   "tags": [
-    "Ίδρυμα Σταύρος Νιάρχος (ΚΠΙΣΝ)"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T18:00:00+02:00",
-     "end": "2027-01-01T20:00:00+02:00",
-     "status": "unknown",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://snfcc.lhwordpressmedia.com/wp-container-prd-snfcc/2026/10/26_12_25_parkyourcinema_love_actually_snfcc_papastrati_low-14.jpg"
-  },
-  {
-   "id": "madagaskari-the-musical-westside-2026",
-   "title": "Μαδαγασκάρη the musical",
-   "category": "theatre",
-   "venue": "West Side Theater (Εκθεσιακό Κέντρο Περιστερίου)",
-   "address": "Δωδεκανήσου 106, Περιστέρι",
-   "area": "west",
-   "ages": {
-    "min": null,
-    "max": null,
-    "text": "δεν αναφέρεται",
-    "source": "unknown"
-   },
-   "price": {
-    "text": "15€ - 40€",
-    "min": 15,
-    "max": 40,
-    "free": false
-   },
-   "booking_url": "https://www.more.com/gr-el/tickets/theater/children/madagaskari-the-musical/",
-   "source_url": "https://www.athinorama.gr/theatre/performance/madagaskari_the_musical-11000806/",
-   "description": "Μιούζικαλ βασισμένο στην ταινία animation Μαδαγασκάρη, με τον Αλέξ, τον Μάρτι, τη Γκλόρια και τον Μέλμαν σε μια νέα τρελή περιπέτεια.",
-   "tags": [
-    "θέατρο",
-    "μιούζικαλ",
-    "χριστούγεννα"
-   ],
-   "sessions": [
-    {
-     "start": "2027-01-01T19:00:00+02:00",
-     "end": "2027-01-01T21:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-05T15:00:00+02:00",
-     "end": "2027-01-05T17:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-05T19:00:00+02:00",
-     "end": "2027-01-05T21:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T15:00:00+02:00",
-     "end": "2027-01-06T17:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-06T19:00:00+02:00",
-     "end": "2027-01-06T21:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    },
-    {
-     "start": "2027-01-10T12:00:00+02:00",
-     "end": "2027-01-10T14:00:00+02:00",
-     "status": "unknown",
-     "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2026-12-28T09:12:29+02:00",
-     "note": ""
-    }
-   ],
-   "image": "https://www.athinorama.gr/lmnts/events/theatre/11000806/list.jpg",
-   "organizer": ""
-  },
-  {
    "id": "synaisthimata-εκθεση-στο-παλάτι-του-θυμού",
    "title": "Μουσείο Συναισθημάτων – ΕΚΘΕΣΗ «Στο Παλάτι του Θυμού!»",
    "category": "museum",
@@ -981,7 +216,7 @@
      "end": "2027-01-02T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -989,7 +224,7 @@
      "end": "2027-01-03T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -997,7 +232,7 @@
      "end": "2027-01-04T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1005,7 +240,7 @@
      "end": "2027-01-05T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1013,7 +248,7 @@
      "end": "2027-01-07T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1021,7 +256,7 @@
      "end": "2027-01-09T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1029,7 +264,7 @@
      "end": "2027-01-10T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1037,7 +272,7 @@
      "end": "2027-01-16T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1045,7 +280,7 @@
      "end": "2027-01-17T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1053,7 +288,7 @@
      "end": "2027-01-23T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1061,7 +296,7 @@
      "end": "2027-01-24T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1069,7 +304,7 @@
      "end": "2027-01-30T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1077,10 +312,78 @@
      "end": "2027-01-31T12:30:00+02:00",
      "status": "available",
      "status_text": "6€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     }
    ]
+  },
+  {
+   "id": "more-santa-claus-kingdom-2026-online-prosfora",
+   "title": "🎄 Santa Claus Kingdom 2026 - Online Προσφορά",
+   "category": "other",
+   "organizer": "",
+   "venue": "Μεσογειακές Εκθέσεις - MEC",
+   "address": "Μεσογειακές Εκθέσεις - MEC",
+   "area": "other",
+   "ages": {
+    "min": null,
+    "max": null,
+    "text": "δεν αναφέρεται",
+    "source": "unknown"
+   },
+   "price": {
+    "text": "",
+    "min": null,
+    "max": null,
+    "free": false
+   },
+   "booking_url": "https://www.more.com/gr-el/tickets/happenings/children/offer/festival/santa-claus-kingdom-2026-online-prosfora/",
+   "source_url": "https://www.more.com/gr-el/tickets/happenings/children/offer/festival/santa-claus-kingdom-2026-online-prosfora/",
+   "description": "Από τη λίστα παιδικών εκδηλώσεων του more.com.",
+   "tags": [],
+   "sessions": [
+    {
+     "start": "2027-01-02T10:00:00+02:00",
+     "end": "2027-01-02T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:25+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-03T10:00:00+02:00",
+     "end": "2027-01-03T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:25+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-04T10:00:00+02:00",
+     "end": "2027-01-04T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:25+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-05T10:00:00+02:00",
+     "end": "2027-01-05T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:25+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T10:00:00+02:00",
+     "end": "2027-01-06T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:25+02:00",
+     "note": ""
+    }
+   ],
+   "image": "https://www.more.com/getattachment/d1f32417-5c4f-4389-bd28-f97236b474b2/🎄-Santa-Claus-Kingdom-2026---Online-Προσφορα3b575.png"
   },
   {
    "id": "more-xristougenna-me-tin-paramythoxora",
@@ -1112,7 +415,7 @@
      "end": "2027-01-02T11:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     },
     {
@@ -1120,7 +423,7 @@
      "end": "2027-01-03T11:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     },
     {
@@ -1128,7 +431,7 @@
      "end": "2027-01-03T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     },
     {
@@ -1136,7 +439,7 @@
      "end": "2027-01-10T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     },
     {
@@ -1144,7 +447,7 @@
      "end": "2027-01-17T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     },
     {
@@ -1152,7 +455,7 @@
      "end": "2027-01-24T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:32+02:00",
+     "checked_at": "2027-01-02T06:31:31+02:00",
      "note": ""
     }
    ],
@@ -1191,7 +494,7 @@
      "end": "2027-01-02T11:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": ""
     },
     {
@@ -1199,7 +502,7 @@
      "end": "2027-01-09T11:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": ""
     },
     {
@@ -1207,11 +510,50 @@
      "end": "2027-01-16T11:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": ""
     }
    ],
    "image": "https://s3-eu-west-1.amazonaws.com/static1.goulandris.gr/events/ergastirio1-gkikas-What-a-Wonderful-View-WEB.jpg"
+  },
+  {
+   "id": "christmas-odyssey-floisvos-2026",
+   "title": "\"Christmas Odyssey\" 2026-2027",
+   "category": "other",
+   "venue": "Μαρίνα Φλοίσβου",
+   "address": "Τροκαντερό, Παλαιό Φάληρο",
+   "area": "south",
+   "ages": {
+    "min": 6,
+    "max": 12,
+    "text": "6-12 ετών (σχολική βαθμίδα)",
+    "source": "inferred"
+   },
+   "price": {
+    "text": "",
+    "min": null,
+    "max": null,
+    "free": false
+   },
+   "booking_url": "https://www.artandlife.gr/athens/events/christmas_odyssey_2026_2027",
+   "source_url": "https://www.artandlife.gr/athens/events/christmas_odyssey_2026_2027",
+   "description": "Χριστουγεννιάτικη γιορτή με εγκαταστάσεις/δραστηριότητες στη Μαρίνα Φλοίσβου, καθημερινά 10:00-23:00 έως τις 9/1.",
+   "tags": [
+    "χριστούγεννα",
+    "υπαίθρια εκδήλωση"
+   ],
+   "sessions": [
+    {
+     "start": "2027-01-02T10:00:00+02:00",
+     "end": "2027-01-02T23:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:17:21+02:00",
+     "note": ""
+    }
+   ],
+   "image": "https://www.artandlife.gr/images/480x320/1026211.jpg",
+   "organizer": ""
   },
   {
    "id": "eef-mythoi-tou-astrofotistou-ouranou",
@@ -1245,9 +587,9 @@
     {
      "start": "2027-01-02T10:30:00+02:00",
      "end": "2027-01-02T11:02:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1255,7 +597,7 @@
      "end": "2027-01-03T11:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1263,7 +605,7 @@
      "end": "2027-01-03T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1271,7 +613,7 @@
      "end": "2027-01-04T11:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1279,7 +621,7 @@
      "end": "2027-01-05T12:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1287,7 +629,7 @@
      "end": "2027-01-05T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1295,7 +637,7 @@
      "end": "2027-01-06T11:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1303,7 +645,7 @@
      "end": "2027-01-06T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1311,7 +653,7 @@
      "end": "2027-01-09T12:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1319,7 +661,7 @@
      "end": "2027-01-10T13:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1327,7 +669,7 @@
      "end": "2027-01-13T17:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1335,7 +677,7 @@
      "end": "2027-01-16T12:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1343,7 +685,7 @@
      "end": "2027-01-17T13:02:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1351,7 +693,7 @@
      "end": "2027-01-20T17:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1359,7 +701,7 @@
      "end": "2027-01-23T12:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1367,7 +709,7 @@
      "end": "2027-01-24T13:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1375,7 +717,7 @@
      "end": "2027-01-27T17:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1383,7 +725,7 @@
      "end": "2027-01-30T12:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     },
     {
@@ -1391,7 +733,7 @@
      "end": "2027-01-31T13:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:53+02:00",
+     "checked_at": "2027-01-02T06:33:00+02:00",
      "note": ""
     }
    ]
@@ -1429,7 +771,7 @@
      "end": "2027-01-02T13:00:00+02:00",
      "status": "available",
      "status_text": "12€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1437,7 +779,7 @@
      "end": "2027-01-03T13:00:00+02:00",
      "status": "available",
      "status_text": "12€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1445,7 +787,7 @@
      "end": "2027-01-04T13:00:00+02:00",
      "status": "available",
      "status_text": "12€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1453,7 +795,7 @@
      "end": "2027-01-05T13:00:00+02:00",
      "status": "available",
      "status_text": "12€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -1461,7 +803,7 @@
      "end": "2027-01-07T13:00:00+02:00",
      "status": "available",
      "status_text": "12€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     }
    ]
@@ -1496,7 +838,7 @@
      "end": "2027-01-02T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1504,7 +846,7 @@
      "end": "2027-01-03T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1512,7 +854,7 @@
      "end": "2027-01-10T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1520,7 +862,7 @@
      "end": "2027-01-17T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1528,7 +870,7 @@
      "end": "2027-01-24T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1536,7 +878,7 @@
      "end": "2027-01-27T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1544,7 +886,7 @@
      "end": "2027-01-28T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     },
     {
@@ -1552,7 +894,7 @@
      "end": "2027-01-31T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Κάτια Δανδουλάκη, Αθήνα · Το Κοριτσάκι με τα Σπίρτα: Το Μιούζικαλ"
     }
    ],
@@ -1588,7 +930,7 @@
      "end": "2027-01-02T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1596,7 +938,7 @@
      "end": "2027-01-03T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1604,7 +946,7 @@
      "end": "2027-01-08T22:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1612,7 +954,7 @@
      "end": "2027-01-09T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1620,7 +962,7 @@
      "end": "2027-01-10T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1628,7 +970,7 @@
      "end": "2027-01-15T22:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1636,7 +978,7 @@
      "end": "2027-01-16T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1644,15 +986,15 @@
      "end": "2027-01-17T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
      "start": "2027-01-22T17:00:00+02:00",
      "end": "2027-01-22T22:00:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "status": "sold_out",
+     "status_text": "Sold out",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1660,7 +1002,7 @@
      "end": "2027-01-23T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1668,7 +1010,7 @@
      "end": "2027-01-24T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1676,15 +1018,15 @@
      "end": "2027-01-29T22:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
      "start": "2027-01-30T11:00:00+02:00",
      "end": "2027-01-30T16:00:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "status": "sold_out",
+     "status_text": "Sold out",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     },
     {
@@ -1692,7 +1034,7 @@
      "end": "2027-01-31T16:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα"
     }
    ],
@@ -1731,7 +1073,7 @@
      "end": "2027-01-02T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1739,7 +1081,7 @@
      "end": "2027-01-02T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1747,7 +1089,7 @@
      "end": "2027-01-02T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1755,7 +1097,7 @@
      "end": "2027-01-02T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1763,7 +1105,7 @@
      "end": "2027-01-02T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1771,7 +1113,7 @@
      "end": "2027-01-02T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1779,7 +1121,7 @@
      "end": "2027-01-02T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1787,7 +1129,7 @@
      "end": "2027-01-03T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1795,7 +1137,7 @@
      "end": "2027-01-03T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1803,7 +1145,7 @@
      "end": "2027-01-03T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1811,7 +1153,7 @@
      "end": "2027-01-03T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1819,7 +1161,7 @@
      "end": "2027-01-03T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1827,7 +1169,7 @@
      "end": "2027-01-03T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1835,7 +1177,7 @@
      "end": "2027-01-03T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1843,7 +1185,7 @@
      "end": "2027-01-04T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1851,7 +1193,7 @@
      "end": "2027-01-04T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1859,7 +1201,7 @@
      "end": "2027-01-04T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1867,7 +1209,7 @@
      "end": "2027-01-04T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1875,7 +1217,7 @@
      "end": "2027-01-04T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1883,7 +1225,7 @@
      "end": "2027-01-04T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1891,7 +1233,7 @@
      "end": "2027-01-04T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1899,7 +1241,7 @@
      "end": "2027-01-05T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1907,7 +1249,7 @@
      "end": "2027-01-05T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1915,7 +1257,7 @@
      "end": "2027-01-05T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1923,7 +1265,7 @@
      "end": "2027-01-05T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1931,7 +1273,7 @@
      "end": "2027-01-05T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1939,7 +1281,7 @@
      "end": "2027-01-05T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1947,7 +1289,7 @@
      "end": "2027-01-05T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1955,7 +1297,7 @@
      "end": "2027-01-06T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1963,7 +1305,7 @@
      "end": "2027-01-06T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1971,7 +1313,7 @@
      "end": "2027-01-06T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1979,7 +1321,7 @@
      "end": "2027-01-06T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1987,7 +1329,7 @@
      "end": "2027-01-06T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -1995,7 +1337,7 @@
      "end": "2027-01-06T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2003,7 +1345,7 @@
      "end": "2027-01-06T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2011,7 +1353,7 @@
      "end": "2027-01-09T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2019,7 +1361,7 @@
      "end": "2027-01-09T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2027,7 +1369,7 @@
      "end": "2027-01-09T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2035,7 +1377,7 @@
      "end": "2027-01-09T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2043,7 +1385,7 @@
      "end": "2027-01-09T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2051,7 +1393,7 @@
      "end": "2027-01-09T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2059,7 +1401,7 @@
      "end": "2027-01-09T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2067,7 +1409,7 @@
      "end": "2027-01-10T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2075,7 +1417,7 @@
      "end": "2027-01-10T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2083,7 +1425,7 @@
      "end": "2027-01-10T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2091,7 +1433,7 @@
      "end": "2027-01-10T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2099,7 +1441,7 @@
      "end": "2027-01-10T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2107,7 +1449,7 @@
      "end": "2027-01-10T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2115,7 +1457,7 @@
      "end": "2027-01-10T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2123,7 +1465,7 @@
      "end": "2027-01-16T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2131,7 +1473,7 @@
      "end": "2027-01-16T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2139,7 +1481,7 @@
      "end": "2027-01-16T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2147,7 +1489,7 @@
      "end": "2027-01-16T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2155,7 +1497,7 @@
      "end": "2027-01-16T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2163,7 +1505,7 @@
      "end": "2027-01-16T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2171,7 +1513,7 @@
      "end": "2027-01-16T18:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2179,7 +1521,7 @@
      "end": "2027-01-17T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2187,7 +1529,7 @@
      "end": "2027-01-17T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2195,7 +1537,7 @@
      "end": "2027-01-17T14:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2203,7 +1545,7 @@
      "end": "2027-01-17T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2211,7 +1553,7 @@
      "end": "2027-01-17T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2219,7 +1561,7 @@
      "end": "2027-01-17T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2227,7 +1569,7 @@
      "end": "2027-01-17T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2235,7 +1577,7 @@
      "end": "2027-01-23T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2243,7 +1585,7 @@
      "end": "2027-01-23T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2251,7 +1593,7 @@
      "end": "2027-01-23T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2259,7 +1601,7 @@
      "end": "2027-01-23T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2267,7 +1609,7 @@
      "end": "2027-01-23T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2275,7 +1617,7 @@
      "end": "2027-01-23T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2283,7 +1625,7 @@
      "end": "2027-01-23T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2291,7 +1633,7 @@
      "end": "2027-01-24T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2299,7 +1641,7 @@
      "end": "2027-01-24T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2307,7 +1649,7 @@
      "end": "2027-01-24T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2315,7 +1657,7 @@
      "end": "2027-01-24T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2323,7 +1665,7 @@
      "end": "2027-01-24T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2331,7 +1673,7 @@
      "end": "2027-01-24T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2339,7 +1681,7 @@
      "end": "2027-01-24T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2347,7 +1689,7 @@
      "end": "2027-01-30T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2355,7 +1697,7 @@
      "end": "2027-01-30T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2363,7 +1705,7 @@
      "end": "2027-01-30T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2371,7 +1713,7 @@
      "end": "2027-01-30T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2379,7 +1721,7 @@
      "end": "2027-01-30T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2387,7 +1729,7 @@
      "end": "2027-01-30T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2395,7 +1737,7 @@
      "end": "2027-01-30T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2403,7 +1745,7 @@
      "end": "2027-01-31T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2411,7 +1753,7 @@
      "end": "2027-01-31T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2419,7 +1761,7 @@
      "end": "2027-01-31T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2427,7 +1769,7 @@
      "end": "2027-01-31T15:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2435,7 +1777,7 @@
      "end": "2027-01-31T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2443,7 +1785,7 @@
      "end": "2027-01-31T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     },
     {
@@ -2451,7 +1793,7 @@
      "end": "2027-01-31T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     }
    ]
@@ -2696,7 +2038,7 @@
      "end": "2027-01-02T12:15:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2704,7 +2046,7 @@
      "end": "2027-01-02T18:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2712,7 +2054,7 @@
      "end": "2027-01-03T12:15:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2720,7 +2062,7 @@
      "end": "2027-01-03T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2728,7 +2070,7 @@
      "end": "2027-01-04T12:15:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2736,7 +2078,7 @@
      "end": "2027-01-04T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2744,7 +2086,7 @@
      "end": "2027-01-05T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2752,7 +2094,7 @@
      "end": "2027-01-05T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2760,7 +2102,7 @@
      "end": "2027-01-06T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     },
     {
@@ -2768,7 +2110,7 @@
      "end": "2027-01-06T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:45+02:00",
+     "checked_at": "2027-01-02T06:31:42+02:00",
      "note": ""
     }
    ]
@@ -2806,7 +2148,7 @@
      "end": "2027-01-02T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2814,7 +2156,7 @@
      "end": "2027-01-03T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2822,7 +2164,7 @@
      "end": "2027-01-04T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2830,7 +2172,7 @@
      "end": "2027-01-05T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2838,7 +2180,7 @@
      "end": "2027-01-06T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2846,7 +2188,7 @@
      "end": "2027-01-07T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2854,7 +2196,7 @@
      "end": "2027-01-08T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     },
     {
@@ -2862,7 +2204,7 @@
      "end": "2027-01-09T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Από Μηχανής Θέατρο - Κάτω Σκηνή, Μεταξουργείο · ΤΟ ΧΑΜΕΝΟΓΡΑΜΜΑ ΤΟ ΜΑΓΙΚΟΚΛΕΙΔΙ & Ο ΑΪΒΑΣΙΛΗΣ"
     }
    ],
@@ -2898,7 +2240,7 @@
      "end": "2027-01-02T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2906,7 +2248,7 @@
      "end": "2027-01-03T12:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2914,7 +2256,7 @@
      "end": "2027-01-03T14:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2922,7 +2264,7 @@
      "end": "2027-01-06T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2930,7 +2272,7 @@
      "end": "2027-01-10T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2938,7 +2280,7 @@
      "end": "2027-01-17T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2946,7 +2288,7 @@
      "end": "2027-01-24T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     },
     {
@@ -2954,7 +2296,7 @@
      "end": "2027-01-31T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:23+02:00",
+     "checked_at": "2027-01-02T06:31:22+02:00",
      "note": "Θέατρο Άνεσις, Αμπελόκηποι"
     }
    ],
@@ -2990,23 +2332,23 @@
      "end": "2027-01-02T12:40:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
      "start": "2027-01-02T15:00:00+02:00",
      "end": "2027-01-02T16:10:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "status": "sold_out",
+     "status_text": "Sold out",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
      "start": "2027-01-03T12:00:00+02:00",
      "end": "2027-01-03T13:10:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "status": "sold_out",
+     "status_text": "Sold out",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
@@ -3014,7 +2356,7 @@
      "end": "2027-01-03T16:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
@@ -3022,7 +2364,7 @@
      "end": "2027-01-06T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
@@ -3030,7 +2372,7 @@
      "end": "2027-01-10T12:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
@@ -3038,7 +2380,7 @@
      "end": "2027-01-10T16:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     },
     {
@@ -3046,7 +2388,7 @@
      "end": "2027-01-17T16:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Μικρό Γκλόρια, Αθήνα"
     }
    ],
@@ -3084,7 +2426,7 @@
      "end": "2027-01-02T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:34+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3092,7 +2434,7 @@
      "end": "2027-01-03T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:34+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     }
    ],
@@ -3130,7 +2472,7 @@
      "end": "2027-01-02T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3138,7 +2480,7 @@
      "end": "2027-01-03T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3146,7 +2488,7 @@
      "end": "2027-01-10T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3154,7 +2496,7 @@
      "end": "2027-01-17T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3162,7 +2504,7 @@
      "end": "2027-01-24T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -3170,7 +2512,7 @@
      "end": "2027-01-31T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:33+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     }
    ],
@@ -3210,15 +2552,15 @@
      "end": "2027-01-02T12:02:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
      "start": "2027-01-02T16:00:00+02:00",
      "end": "2027-01-02T16:32:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3226,7 +2568,7 @@
      "end": "2027-01-04T16:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3234,7 +2576,7 @@
      "end": "2027-01-09T16:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3242,7 +2584,7 @@
      "end": "2027-01-10T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3250,7 +2592,7 @@
      "end": "2027-01-16T16:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3258,7 +2600,7 @@
      "end": "2027-01-17T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3266,7 +2608,7 @@
      "end": "2027-01-23T16:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3274,7 +2616,7 @@
      "end": "2027-01-24T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3282,7 +2624,7 @@
      "end": "2027-01-30T16:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     },
     {
@@ -3290,7 +2632,7 @@
      "end": "2027-01-31T17:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:01+02:00",
+     "checked_at": "2027-01-02T06:33:09+02:00",
      "note": ""
     }
    ]
@@ -3744,7 +3086,7 @@
      "end": "2027-01-02T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3752,7 +3094,7 @@
      "end": "2027-01-03T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3760,7 +3102,7 @@
      "end": "2027-01-03T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3768,7 +3110,7 @@
      "end": "2027-01-10T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3776,7 +3118,7 @@
      "end": "2027-01-17T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3784,7 +3126,7 @@
      "end": "2027-01-24T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     },
     {
@@ -3792,7 +3134,7 @@
      "end": "2027-01-31T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:21+02:00",
      "note": "Θέατρο Τζένη Καρέζη, Σύνταγμα"
     }
    ],
@@ -3828,7 +3170,7 @@
      "end": "2027-01-02T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Θέατρο Βέμπο, Μεταξουργείο"
     },
     {
@@ -3836,7 +3178,7 @@
      "end": "2027-01-03T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Θέατρο Βέμπο, Μεταξουργείο"
     },
     {
@@ -3844,7 +3186,7 @@
      "end": "2027-01-06T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Θέατρο Βέμπο, Μεταξουργείο"
     },
     {
@@ -3852,7 +3194,7 @@
      "end": "2027-01-09T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Θέατρο Βέμπο, Μεταξουργείο"
     },
     {
@@ -3860,11 +3202,55 @@
      "end": "2027-01-10T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Θέατρο Βέμπο, Μεταξουργείο"
     }
    ],
    "image": "https://www.more.com/getattachment/6653863c-2593-4201-981d-334e1fda0d4b/ΣΚΡΟΥΤΖ---ΤΑ-ΜΑΓΙΚΑ-ΧΡΙΣΤΟΥΓΕΝΝΑ30a6eb4b-0440-4225.png"
+  },
+  {
+   "id": "more-an-akouseis-ta-paidia-me-leuteri-alkbiad",
+   "title": "ΑΝ ΑΚΟΥΣΕΙΣ ΤΑ ΠΑΙΔΙΑ ΜΕ ΛΕΥΤΕΡΗ & ΑΛΚΒΙΑΔΗ",
+   "category": "other",
+   "organizer": "",
+   "venue": "Σταυρός του Νότου - Σταυρός του Νότου Plus",
+   "address": "Φραντζή 14, Νέος Κόσμος",
+   "area": "other",
+   "ages": {
+    "min": null,
+    "max": null,
+    "text": "δεν αναφέρεται",
+    "source": "unknown"
+   },
+   "price": {
+    "text": "10–12€",
+    "min": 10.0,
+    "max": 12.0,
+    "free": false
+   },
+   "booking_url": "https://www.more.com/gr-el/tickets/music/children/an-akouseis-ta-paidia-me-leuteri-alkbiadi/",
+   "source_url": "https://www.more.com/gr-el/tickets/music/children/an-akouseis-ta-paidia-me-leuteri-alkbiadi/",
+   "description": "Από τη λίστα παιδικών εκδηλώσεων του more.com.",
+   "tags": [],
+   "sessions": [
+    {
+     "start": "2027-01-02T12:00:00+02:00",
+     "end": "2027-01-02T13:00:00+02:00",
+     "status": "available",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:32+02:00",
+     "note": "Σταυρός του Νότου - Σταυρός του Νότου Plus, Ν. Κόσμος · ΑΝ ΑΚΟΥΣΕΙΣ ΤΑ ΠΑΙΔΙΑ ΜΕ ΛΕΥΤΕΡΗ & ΑΛΚΙΒΙΑΔΗ"
+    },
+    {
+     "start": "2027-01-03T12:00:00+02:00",
+     "end": "2027-01-03T13:00:00+02:00",
+     "status": "available",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:32+02:00",
+     "note": "Σταυρός του Νότου - Σταυρός του Νότου Plus, Ν. Κόσμος · ΑΝ ΑΚΟΥΣΕΙΣ ΤΑ ΠΑΙΔΙΑ ΜΕ ΛΕΥΤΕΡΗ & ΑΛΚΙΒΙΑΔΗ"
+    }
+   ],
+   "image": "https://www.more.com/getattachment/37958124-530b-4fb3-a838-a1cb59600989/ΑΝ-ΑΚΟΥΣΕΙΣ-ΤΑ-ΠΑΙΔΙΑ-ΜΕ-ΛΕΥΤΕΡΗ---ΑΛΚΒΙΑΔΗ12efe0d.png"
   },
   {
    "id": "more-o-karagkiozis-tou-tasou-konsta-paei-para",
@@ -3898,7 +3284,7 @@
      "end": "2027-01-02T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     },
     {
@@ -3906,7 +3292,7 @@
      "end": "2027-01-06T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     },
     {
@@ -3914,7 +3300,7 @@
      "end": "2027-01-10T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     },
     {
@@ -3922,7 +3308,7 @@
      "end": "2027-01-17T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     },
     {
@@ -3930,7 +3316,7 @@
      "end": "2027-01-24T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     },
     {
@@ -3938,7 +3324,7 @@
      "end": "2027-01-31T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:33+02:00",
+     "checked_at": "2027-01-02T06:31:32+02:00",
      "note": ""
     }
    ],
@@ -3976,7 +3362,7 @@
      "end": "2027-01-02T13:15:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": ""
     },
     {
@@ -3984,7 +3370,7 @@
      "end": "2027-01-03T13:15:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": ""
     }
    ]
@@ -4316,6 +3702,52 @@
    "organizer": ""
   },
   {
+   "id": "xristougenniatiko-oneiro-tou-skroutz-asomaton-2026",
+   "title": "Το Χριστουγεννιάτικο Όνειρο του Σκρουτζ (5η χρονιά) – Χώρος Τέχνης Ασωμάτων",
+   "category": "theatre",
+   "venue": "Χώρος Τέχνης Ασωμάτων",
+   "address": "Αγίων Ασωμάτων 6, Θησείο",
+   "area": "athens-center",
+   "ages": {
+    "min": 6,
+    "max": null,
+    "text": "για παιδιά από 6+",
+    "source": "stated"
+   },
+   "price": {
+    "text": "15€ / 10€ (παιδικό)",
+    "min": 10,
+    "max": 15,
+    "free": false
+   },
+   "booking_url": "https://www.ticketservices.gr/event/to-xristougeniatiko-oneiro-tou-skroutz/?lang=el",
+   "source_url": "https://www.ticketservices.gr/event/to-xristougeniatiko-oneiro-tou-skroutz/?lang=el",
+   "description": "Παράσταση για όλη την οικογένεια (παιδιά από 6+), 5η χρονιά, βασισμένη στο βιβλίο του Καρόλου Ντίκενς «Μια Χριστουγεννιάτικη ιστορία» σε διασκευή/σκηνοθεσία Γιάννη Ρωμανού. 25-27/12/2026 & 1-3/1/2027, 12:00, διάρκεια 90'.",
+   "tags": [
+    "θέατρο",
+    "χριστούγεννα"
+   ],
+   "sessions": [
+    {
+     "start": "2027-01-02T12:00:00+02:00",
+     "end": "2027-01-02T13:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-21T08:37:55+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-03T12:00:00+02:00",
+     "end": "2027-01-03T13:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-21T08:37:55+02:00",
+     "note": ""
+    }
+   ],
+   "organizer": ""
+  },
+  {
    "id": "karagkiozi-na-ta-poume-paraga-2026",
    "title": "Καραγκιόζη, να τα πούμε",
    "category": "theatre",
@@ -4389,7 +3821,7 @@
      "end": "2027-01-02T18:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -4397,7 +3829,7 @@
      "end": "2027-01-02T14:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -4532,7 +3964,7 @@
      "end": "2027-01-02T13:10:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4540,7 +3972,7 @@
      "end": "2027-01-02T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4548,7 +3980,7 @@
      "end": "2027-01-03T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4556,7 +3988,7 @@
      "end": "2027-01-03T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4564,7 +3996,7 @@
      "end": "2027-01-04T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4572,7 +4004,7 @@
      "end": "2027-01-04T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4580,7 +4012,7 @@
      "end": "2027-01-05T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4588,7 +4020,7 @@
      "end": "2027-01-06T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4596,7 +4028,7 @@
      "end": "2027-01-06T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4604,7 +4036,7 @@
      "end": "2027-01-08T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4612,7 +4044,7 @@
      "end": "2027-01-09T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4620,7 +4052,7 @@
      "end": "2027-01-10T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4628,7 +4060,7 @@
      "end": "2027-01-10T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4636,7 +4068,7 @@
      "end": "2027-01-15T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4644,7 +4076,7 @@
      "end": "2027-01-16T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4652,7 +4084,7 @@
      "end": "2027-01-17T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4660,7 +4092,7 @@
      "end": "2027-01-17T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4668,7 +4100,7 @@
      "end": "2027-01-22T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4676,7 +4108,7 @@
      "end": "2027-01-23T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4684,7 +4116,7 @@
      "end": "2027-01-24T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4692,7 +4124,7 @@
      "end": "2027-01-24T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4700,7 +4132,7 @@
      "end": "2027-01-29T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4708,7 +4140,7 @@
      "end": "2027-01-30T17:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4716,7 +4148,7 @@
      "end": "2027-01-31T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     },
     {
@@ -4724,7 +4156,7 @@
      "end": "2027-01-31T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:21+02:00",
+     "checked_at": "2027-01-02T06:32:23+02:00",
      "note": ""
     }
    ]
@@ -4762,7 +4194,7 @@
      "end": "2027-01-02T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -4770,7 +4202,7 @@
      "end": "2027-01-03T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -4778,7 +4210,7 @@
      "end": "2027-01-04T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -4786,7 +4218,7 @@
      "end": "2027-01-05T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     },
     {
@@ -4794,7 +4226,7 @@
      "end": "2027-01-07T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     }
    ]
@@ -4885,9 +4317,9 @@
     {
      "start": "2027-01-02T13:40:00+02:00",
      "end": "2027-01-02T14:20:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4895,7 +4327,7 @@
      "end": "2027-01-02T18:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4903,15 +4335,15 @@
      "end": "2027-01-03T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
      "start": "2027-01-03T19:20:00+02:00",
      "end": "2027-01-03T20:00:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4919,7 +4351,7 @@
      "end": "2027-01-04T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4927,7 +4359,7 @@
      "end": "2027-01-05T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4935,7 +4367,7 @@
      "end": "2027-01-05T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     },
     {
@@ -4943,7 +4375,7 @@
      "end": "2027-01-06T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:47+02:00",
+     "checked_at": "2027-01-02T06:31:45+02:00",
      "note": ""
     }
    ]
@@ -5041,7 +4473,7 @@
      "end": "2027-01-02T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     },
     {
@@ -5049,7 +4481,7 @@
      "end": "2027-01-03T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     },
     {
@@ -5057,7 +4489,7 @@
      "end": "2027-01-10T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     },
     {
@@ -5065,7 +4497,7 @@
      "end": "2027-01-17T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     },
     {
@@ -5073,7 +4505,7 @@
      "end": "2027-01-24T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     },
     {
@@ -5081,7 +4513,7 @@
      "end": "2027-01-31T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:24+02:00",
+     "checked_at": "2027-01-02T06:31:23+02:00",
      "note": "Ελληνικός Κόσμος - ΘΕΑΤΡΟΝ (Αιθ. Αντιγόνη), Ταύρος · Η ΠΑΝΑΓΙΑ ΤΩΝ ΠΑΡΙΣΙΩΝ 2ος ΧΡΟΝΟΣ ΕΠΙΤΥΧΙΑΣ"
     }
    ],
@@ -5121,7 +4553,7 @@
      "end": "2027-01-02T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5129,7 +4561,7 @@
      "end": "2027-01-02T20:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5137,7 +4569,7 @@
      "end": "2027-01-03T14:22:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5145,7 +4577,7 @@
      "end": "2027-01-03T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5153,7 +4585,7 @@
      "end": "2027-01-04T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5161,7 +4593,7 @@
      "end": "2027-01-04T20:02:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5169,7 +4601,7 @@
      "end": "2027-01-05T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5177,7 +4609,7 @@
      "end": "2027-01-05T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5185,7 +4617,7 @@
      "end": "2027-01-06T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5193,7 +4625,7 @@
      "end": "2027-01-08T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5201,7 +4633,7 @@
      "end": "2027-01-09T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5209,7 +4641,7 @@
      "end": "2027-01-10T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5217,7 +4649,7 @@
      "end": "2027-01-13T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5225,7 +4657,7 @@
      "end": "2027-01-15T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5233,7 +4665,7 @@
      "end": "2027-01-16T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5241,7 +4673,7 @@
      "end": "2027-01-17T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5249,7 +4681,7 @@
      "end": "2027-01-20T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5257,7 +4689,7 @@
      "end": "2027-01-22T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5265,7 +4697,7 @@
      "end": "2027-01-23T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5273,7 +4705,7 @@
      "end": "2027-01-24T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5281,7 +4713,7 @@
      "end": "2027-01-27T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5289,7 +4721,7 @@
      "end": "2027-01-29T18:42:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5297,7 +4729,7 @@
      "end": "2027-01-30T18:52:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     },
     {
@@ -5305,7 +4737,7 @@
      "end": "2027-01-31T15:32:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:33:09+02:00",
+     "checked_at": "2027-01-02T06:33:17+02:00",
      "note": ""
     }
    ]
@@ -5340,7 +4772,7 @@
      "end": "2027-01-02T16:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "Θέατρο Αργώ - Κεντρική Σκηνή, Μεταξουργείο · Φον Κουραμπιές εναντίον Κόμη Μελομακαρόνη - Aθήνα"
     },
     {
@@ -5348,7 +4780,7 @@
      "end": "2027-01-05T16:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "Θέατρο Αργώ - Κεντρική Σκηνή, Μεταξουργείο · Φον Κουραμπιές εναντίον Κόμη Μελομακαρόνη - Aθήνα"
     },
     {
@@ -5356,7 +4788,7 @@
      "end": "2027-01-06T16:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "Θέατρο Αργώ - Κεντρική Σκηνή, Μεταξουργείο · Φον Κουραμπιές εναντίον Κόμη Μελομακαρόνη - Aθήνα"
     }
    ],
@@ -5402,6 +4834,82 @@
    "organizer": ""
   },
   {
+   "id": "more-o-koumos-tou-ai-basili",
+   "title": "Ο Κούμος του Αϊ-Βασίλη",
+   "category": "other",
+   "organizer": "",
+   "venue": "Κούμος",
+   "address": "Κούμος",
+   "area": "other",
+   "ages": {
+    "min": null,
+    "max": null,
+    "text": "δεν αναφέρεται",
+    "source": "unknown"
+   },
+   "price": {
+    "text": "",
+    "min": null,
+    "max": null,
+    "free": false
+   },
+   "booking_url": "https://www.more.com/gr-el/tickets/happenings/children/festival/o-koumos-tou-ai-basili/",
+   "source_url": "https://www.more.com/gr-el/tickets/happenings/children/festival/o-koumos-tou-ai-basili/",
+   "description": "Από τη λίστα παιδικών εκδηλώσεων του more.com.",
+   "tags": [],
+   "sessions": [
+    {
+     "start": "2027-01-02T16:00:00+02:00",
+     "end": "2027-01-02T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-03T16:00:00+02:00",
+     "end": "2027-01-03T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-04T16:00:00+02:00",
+     "end": "2027-01-04T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-05T19:00:00+02:00",
+     "end": "2027-01-05T21:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T16:00:00+02:00",
+     "end": "2027-01-06T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T16:00:00+02:00",
+     "end": "2027-01-06T22:00:00+02:00",
+     "status": "unknown",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:24+02:00",
+     "note": ""
+    }
+   ],
+   "image": "https://www.more.com/getattachment/8f6636e5-23ca-482b-bea9-e102701fa09b/Ο-Κουμος-του-Αι-Βασιληa4263c40-fad5-46cd-9a11-fbbe.png"
+  },
+  {
    "id": "more-paidiki-skini-theatro-lyxnos-2026-2027",
    "title": "ΠΑΙΔΙΚΗ ΣΚΗΝΗ Θέατρο Λύχνος 2026-2027",
    "category": "theatre",
@@ -5431,7 +4939,7 @@
      "end": "2027-01-02T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΣΥΜΜΟΡΙΑ ΤΩΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ \"Μαγεμένο Έλατο\""
     },
     {
@@ -5439,7 +4947,7 @@
      "end": "2027-01-02T19:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΣΥΜΜΟΡΙΑ ΤΩΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ \"Μαγεμένο Έλατο\""
     },
     {
@@ -5447,7 +4955,7 @@
      "end": "2027-01-03T12:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5455,7 +4963,7 @@
      "end": "2027-01-03T14:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5463,7 +4971,7 @@
      "end": "2027-01-03T17:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5471,7 +4979,7 @@
      "end": "2027-01-03T19:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5479,7 +4987,7 @@
      "end": "2027-01-04T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Τα Χριστούγεννα της Γκάμπι"
     },
     {
@@ -5487,7 +4995,7 @@
      "end": "2027-01-04T19:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Τα Χριστούγεννα της Γκάμπι"
     },
     {
@@ -5495,7 +5003,7 @@
      "end": "2027-01-06T12:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5503,7 +5011,7 @@
      "end": "2027-01-06T14:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΣΥΜΜΟΡΙΑ ΤΩΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ \"Μαγεμένο Έλατο\""
     },
     {
@@ -5511,7 +5019,7 @@
      "end": "2027-01-06T17:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο Ρούντολφ και τα Ξωτικά του Άι Βασίλη"
     },
     {
@@ -5519,7 +5027,7 @@
      "end": "2027-01-06T19:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΣΥΜΜΟΡΙΑ ΤΩΝ ΧΡΙΣΤΟΥΓΕΝΝΩΝ \"Μαγεμένο Έλατο\""
     },
     {
@@ -5527,7 +5035,7 @@
      "end": "2027-01-09T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΠΑΠΟΥΤΣΩΜΕΝΟΣ ΓΑΤΟΣ"
     },
     {
@@ -5535,7 +5043,7 @@
      "end": "2027-01-09T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΤΖΑΚ ΚΑΙ Η ΦΑΣΟΛΙΑ - 6ος χρόνος"
     },
     {
@@ -5543,7 +5051,7 @@
      "end": "2027-01-10T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΠΟΥ ΔΕΝ ΗΘΕΛΕ ΝΑ ΤΟΝ ΦΟΒΟΥΝΤΑΙ"
     },
     {
@@ -5551,7 +5059,7 @@
      "end": "2027-01-10T14:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · ΑΛΑΝΤΙΝ"
     },
     {
@@ -5559,7 +5067,7 @@
      "end": "2027-01-10T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΚΟΚΚΙΝΟΣΚΟΥΦΙΤΣΑ"
     },
     {
@@ -5567,7 +5075,7 @@
      "end": "2027-01-10T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΚΑΙ ΤΑ 7 ΚΑΤΣΙΚΑΚΙΑ - 8ος χρόνος!"
     },
     {
@@ -5575,7 +5083,7 @@
      "end": "2027-01-16T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΠΑΠΟΥΤΣΩΜΕΝΟΣ ΓΑΤΟΣ"
     },
     {
@@ -5583,7 +5091,7 @@
      "end": "2027-01-16T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΤΖΑΚ ΚΑΙ Η ΦΑΣΟΛΙΑ - 6ος χρόνος"
     },
     {
@@ -5591,7 +5099,7 @@
      "end": "2027-01-17T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΠΟΥ ΔΕΝ ΗΘΕΛΕ ΝΑ ΤΟΝ ΦΟΒΟΥΝΤΑΙ"
     },
     {
@@ -5599,7 +5107,7 @@
      "end": "2027-01-17T14:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · ΑΛΑΝΤΙΝ"
     },
     {
@@ -5607,7 +5115,7 @@
      "end": "2027-01-17T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΚΟΚΚΙΝΟΣΚΟΥΦΙΤΣΑ"
     },
     {
@@ -5615,7 +5123,7 @@
      "end": "2027-01-17T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΚΑΙ ΤΑ 7 ΚΑΤΣΙΚΑΚΙΑ - 8ος χρόνος!"
     },
     {
@@ -5623,7 +5131,7 @@
      "end": "2027-01-23T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΠΑΠΟΥΤΣΩΜΕΝΟΣ ΓΑΤΟΣ"
     },
     {
@@ -5631,7 +5139,7 @@
      "end": "2027-01-23T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΤΖΑΚ ΚΑΙ Η ΦΑΣΟΛΙΑ - 6ος χρόνος"
     },
     {
@@ -5639,7 +5147,7 @@
      "end": "2027-01-24T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΠΟΥ ΔΕΝ ΗΘΕΛΕ ΝΑ ΤΟΝ ΦΟΒΟΥΝΤΑΙ"
     },
     {
@@ -5647,7 +5155,7 @@
      "end": "2027-01-24T14:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · ΑΛΑΝΤΙΝ"
     },
     {
@@ -5655,7 +5163,7 @@
      "end": "2027-01-24T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΚΟΚΚΙΝΟΣΚΟΥΦΙΤΣΑ"
     },
     {
@@ -5663,7 +5171,7 @@
      "end": "2027-01-24T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΚΑΙ ΤΑ 7 ΚΑΤΣΙΚΑΚΙΑ - 8ος χρόνος!"
     },
     {
@@ -5671,7 +5179,7 @@
      "end": "2027-01-30T17:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΠΑΠΟΥΤΣΩΜΕΝΟΣ ΓΑΤΟΣ"
     },
     {
@@ -5679,7 +5187,7 @@
      "end": "2027-01-30T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΤΖΑΚ ΚΑΙ Η ΦΑΣΟΛΙΑ - 6ος χρόνος"
     },
     {
@@ -5687,7 +5195,7 @@
      "end": "2027-01-31T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΠΟΥ ΔΕΝ ΗΘΕΛΕ ΝΑ ΤΟΝ ΦΟΒΟΥΝΤΑΙ"
     },
     {
@@ -5695,7 +5203,7 @@
      "end": "2027-01-31T14:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · ΑΛΑΝΤΙΝ"
     },
     {
@@ -5703,7 +5211,7 @@
      "end": "2027-01-31T17:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Η ΚΟΚΚΙΝΟΣΚΟΥΦΙΤΣΑ"
     },
     {
@@ -5711,7 +5219,7 @@
      "end": "2027-01-31T19:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:29+02:00",
+     "checked_at": "2027-01-02T06:31:29+02:00",
      "note": "Θέατρο Λύχνος Τέχνης & Πολιτισμού, Γκάζι · Ο ΛΥΚΟΣ ΚΑΙ ΤΑ 7 ΚΑΤΣΙΚΑΚΙΑ - 8ος χρόνος!"
     }
    ],
@@ -6007,7 +5515,7 @@
      "end": "2027-01-02T19:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -6045,7 +5553,7 @@
      "end": "2027-01-02T19:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -6234,6 +5742,140 @@
    "organizer": ""
   },
   {
+   "id": "circo-bonaccini-around-the-world-alimos",
+   "title": "Circo Bonaccini «Around the World» – Άλιμος",
+   "category": "other",
+   "venue": "Circo Bonaccini (μεγάλη τέντα), Λεωφόρος Αλίμου",
+   "address": "Λεωφόρος Αλίμου, διασταύρωση με την οδό Λαμίας, Άλιμος",
+   "area": "south",
+   "ages": {
+    "min": null,
+    "max": 99,
+    "text": "οικογενειακή παράσταση για μικρούς και μεγάλους — δεν αναφέρεται ηλικία",
+    "source": "unknown"
+   },
+   "price": {
+    "text": "13–20€ (πλάγια 13€ παιδικό / 15€ ενήλικες, κεντρική 15€/18€, θεωρεία 18€/20€)",
+    "min": 13,
+    "max": 20,
+    "free": false
+   },
+   "booking_url": "https://www.ticketservices.gr/event/circo-bonaccini-around-the-world-alimos?lang=el",
+   "source_url": "https://www.ticketservices.gr/event/circo-bonaccini-around-the-world-alimos?lang=el",
+   "description": "Ο «Γύρος του Κόσμου» του Ιουλίου Βερν σε τσίρκο: 25 καλλιτέχνες, αερόστατα, ακροβατικά και ζογκλερικά. 6/11/2026–10/1/2027. Δευ–Τετ 18:00, Παρ–Σάβ 18:00 & 20:30, Κυρ 11:30 & 18:00 (Πέμπτη ρεπό).",
+   "tags": [
+    "τσίρκο",
+    "οικογενειακή παράσταση"
+   ],
+   "sessions": [
+    {
+     "start": "2027-01-02T18:00:00+02:00",
+     "end": "2027-01-02T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-02T20:30:00+02:00",
+     "end": "2027-01-02T22:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-03T11:30:00+02:00",
+     "end": "2027-01-03T13:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-03T18:00:00+02:00",
+     "end": "2027-01-03T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-04T18:00:00+02:00",
+     "end": "2027-01-04T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-05T18:00:00+02:00",
+     "end": "2027-01-05T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T18:00:00+02:00",
+     "end": "2027-01-06T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-08T18:00:00+02:00",
+     "end": "2027-01-08T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-08T20:30:00+02:00",
+     "end": "2027-01-08T22:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-09T18:00:00+02:00",
+     "end": "2027-01-09T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-09T20:30:00+02:00",
+     "end": "2027-01-09T22:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-10T11:30:00+02:00",
+     "end": "2027-01-10T13:30:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-10T18:00:00+02:00",
+     "end": "2027-01-10T20:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-11-02T08:07:49+02:00",
+     "note": ""
+    }
+   ],
+   "organizer": ""
+  },
+  {
    "id": "inst-snfcc-org-holiday-frequencies-by-snfcc-youth-council",
    "title": "Holiday Frequencies by SNFCC Youth Council",
    "category": "music",
@@ -6265,7 +5907,7 @@
      "end": "2027-01-02T22:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -6304,7 +5946,7 @@
      "end": "2027-01-03T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:21+02:00",
      "note": ""
     },
     {
@@ -6312,7 +5954,7 @@
      "end": "2027-01-10T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:21+02:00",
      "note": ""
     },
     {
@@ -6320,7 +5962,7 @@
      "end": "2027-01-17T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:21+02:00",
      "note": ""
     },
     {
@@ -6328,7 +5970,7 @@
      "end": "2027-01-24T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:21+02:00",
      "note": ""
     },
     {
@@ -6336,7 +5978,7 @@
      "end": "2027-01-31T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:21+02:00",
      "note": ""
     }
    ],
@@ -6678,7 +6320,7 @@
      "end": "2027-01-03T12:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6686,7 +6328,7 @@
      "end": "2027-01-03T16:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6694,7 +6336,7 @@
      "end": "2027-01-06T14:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6702,7 +6344,7 @@
      "end": "2027-01-10T12:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6710,7 +6352,7 @@
      "end": "2027-01-10T16:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6718,7 +6360,7 @@
      "end": "2027-01-17T12:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6726,7 +6368,7 @@
      "end": "2027-01-17T16:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6734,7 +6376,7 @@
      "end": "2027-01-24T12:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6742,7 +6384,7 @@
      "end": "2027-01-24T16:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6750,7 +6392,7 @@
      "end": "2027-01-31T12:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     },
     {
@@ -6758,7 +6400,7 @@
      "end": "2027-01-31T16:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:26+02:00",
      "note": "Θέατρο Τέχνης Κ. Κουν - Σκηνή Φρυνίχου, Αθήνα"
     }
    ],
@@ -6798,7 +6440,7 @@
      "end": "2027-01-03T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6806,7 +6448,7 @@
      "end": "2027-01-04T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6814,7 +6456,7 @@
      "end": "2027-01-05T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6822,7 +6464,7 @@
      "end": "2027-01-06T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6830,7 +6472,7 @@
      "end": "2027-01-09T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6838,7 +6480,7 @@
      "end": "2027-01-14T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6846,7 +6488,7 @@
      "end": "2027-01-16T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6854,7 +6496,7 @@
      "end": "2027-01-21T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6862,7 +6504,7 @@
      "end": "2027-01-23T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6870,7 +6512,7 @@
      "end": "2027-01-28T17:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     },
     {
@@ -6878,7 +6520,7 @@
      "end": "2027-01-30T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:47+02:00",
+     "checked_at": "2027-01-02T06:32:53+02:00",
      "note": ""
     }
    ]
@@ -7370,7 +7012,7 @@
      "end": "2027-01-03T12:55:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Θέατρο Μεταξουργείο, Μεταξουργείο · Τα γενέθλια της Ριρίκας - 4η χρονιά"
     },
     {
@@ -7378,7 +7020,7 @@
      "end": "2027-01-10T12:55:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Θέατρο Μεταξουργείο, Μεταξουργείο · Τα γενέθλια της Ριρίκας - 4η χρονιά"
     },
     {
@@ -7386,7 +7028,7 @@
      "end": "2027-01-17T12:55:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Θέατρο Μεταξουργείο, Μεταξουργείο · Τα γενέθλια της Ριρίκας - 4η χρονιά"
     },
     {
@@ -7394,7 +7036,7 @@
      "end": "2027-01-24T12:55:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Θέατρο Μεταξουργείο, Μεταξουργείο · Τα γενέθλια της Ριρίκας - 4η χρονιά"
     },
     {
@@ -7402,7 +7044,7 @@
      "end": "2027-01-31T12:55:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Θέατρο Μεταξουργείο, Μεταξουργείο · Τα γενέθλια της Ριρίκας - 4η χρονιά"
     }
    ],
@@ -7438,7 +7080,7 @@
      "end": "2027-01-03T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7446,7 +7088,7 @@
      "end": "2027-01-04T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7454,7 +7096,7 @@
      "end": "2027-01-05T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7462,7 +7104,7 @@
      "end": "2027-01-06T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7470,7 +7112,7 @@
      "end": "2027-01-10T13:00:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7478,7 +7120,7 @@
      "end": "2027-01-10T16:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7486,7 +7128,7 @@
      "end": "2027-01-17T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7494,7 +7136,7 @@
      "end": "2027-01-17T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7502,7 +7144,7 @@
      "end": "2027-01-24T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7510,7 +7152,7 @@
      "end": "2027-01-24T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7518,7 +7160,7 @@
      "end": "2027-01-31T13:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     },
     {
@@ -7526,7 +7168,7 @@
      "end": "2027-01-31T16:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:22+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": "Θέατρο Βασιλάκου _ Μαριάννα Τόλη, Κεραμεικός"
     }
    ],
@@ -7776,7 +7418,7 @@
      "end": "2027-01-03T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:20+02:00",
      "note": ""
     },
     {
@@ -7784,7 +7426,7 @@
      "end": "2027-01-10T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:20+02:00",
      "note": ""
     },
     {
@@ -7792,7 +7434,7 @@
      "end": "2027-01-17T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:20+02:00",
      "note": ""
     },
     {
@@ -7800,7 +7442,7 @@
      "end": "2027-01-24T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:20+02:00",
      "note": ""
     },
     {
@@ -7808,7 +7450,7 @@
      "end": "2027-01-31T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:13+02:00",
+     "checked_at": "2027-01-02T06:33:20+02:00",
      "note": ""
     }
    ],
@@ -8001,7 +7643,7 @@
      "end": "2027-01-03T15:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο ΛΑΜΠΕΤΗ, Αθήνα"
     },
     {
@@ -8009,7 +7651,7 @@
      "end": "2027-01-10T15:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο ΛΑΜΠΕΤΗ, Αθήνα"
     },
     {
@@ -8017,7 +7659,7 @@
      "end": "2027-01-17T15:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο ΛΑΜΠΕΤΗ, Αθήνα"
     },
     {
@@ -8025,7 +7667,7 @@
      "end": "2027-01-24T15:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο ΛΑΜΠΕΤΗ, Αθήνα"
     },
     {
@@ -8033,7 +7675,7 @@
      "end": "2027-01-31T15:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:30+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο ΛΑΜΠΕΤΗ, Αθήνα"
     }
    ]
@@ -8068,7 +7710,7 @@
      "end": "2027-01-03T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "ΝΕΟΣ Ακάδημος, Αθήνα"
     },
     {
@@ -8076,7 +7718,7 @@
      "end": "2027-01-10T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "ΝΕΟΣ Ακάδημος, Αθήνα"
     },
     {
@@ -8084,7 +7726,7 @@
      "end": "2027-01-17T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "ΝΕΟΣ Ακάδημος, Αθήνα"
     },
     {
@@ -8092,7 +7734,7 @@
      "end": "2027-01-24T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "ΝΕΟΣ Ακάδημος, Αθήνα"
     },
     {
@@ -8100,7 +7742,7 @@
      "end": "2027-01-31T16:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:31+02:00",
+     "checked_at": "2027-01-02T06:31:30+02:00",
      "note": "ΝΕΟΣ Ακάδημος, Αθήνα"
     }
    ],
@@ -8871,15 +8513,15 @@
      "end": "2027-01-03T21:10:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
      "start": "2027-01-05T20:30:00+02:00",
      "end": "2027-01-05T21:10:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8887,7 +8529,7 @@
      "end": "2027-01-08T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8895,7 +8537,7 @@
      "end": "2027-01-09T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8903,7 +8545,7 @@
      "end": "2027-01-15T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8911,7 +8553,7 @@
      "end": "2027-01-16T20:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8919,7 +8561,7 @@
      "end": "2027-01-22T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8927,7 +8569,7 @@
      "end": "2027-01-23T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8935,7 +8577,7 @@
      "end": "2027-01-29T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     },
     {
@@ -8943,7 +8585,7 @@
      "end": "2027-01-30T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:30+02:00",
+     "checked_at": "2027-01-02T06:32:34+02:00",
      "note": ""
     }
    ]
@@ -8980,7 +8622,7 @@
      "end": "2027-01-04T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9020,7 +8662,7 @@
      "end": "2027-01-04T12:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:49+02:00",
+     "checked_at": "2027-01-02T06:31:49+02:00",
      "note": ""
     },
     {
@@ -9028,15 +8670,15 @@
      "end": "2027-01-05T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:49+02:00",
+     "checked_at": "2027-01-02T06:31:49+02:00",
      "note": ""
     },
     {
      "start": "2027-01-07T11:00:00+02:00",
      "end": "2027-01-07T12:30:00+02:00",
-     "status": "few",
-     "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:49+02:00",
+     "status": "available",
+     "status_text": "",
+     "checked_at": "2027-01-02T06:31:49+02:00",
      "note": ""
     }
    ]
@@ -9172,15 +8814,15 @@
      "end": "2027-01-04T14:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:48+02:00",
+     "checked_at": "2027-01-02T06:31:46+02:00",
      "note": ""
     },
     {
      "start": "2027-01-05T12:30:00+02:00",
      "end": "2027-01-05T14:00:00+02:00",
-     "status": "available",
-     "status_text": "",
-     "checked_at": "2027-01-01T06:31:48+02:00",
+     "status": "few",
+     "status_text": "MEDIUM",
+     "checked_at": "2027-01-02T06:31:46+02:00",
      "note": ""
     }
    ]
@@ -9281,7 +8923,7 @@
      "end": "2027-01-04T19:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -9289,7 +8931,7 @@
      "end": "2027-01-30T21:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9329,7 +8971,7 @@
      "end": "2027-01-04T18:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9337,7 +8979,7 @@
      "end": "2027-01-10T20:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9345,7 +8987,7 @@
      "end": "2027-01-14T19:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9353,7 +8995,7 @@
      "end": "2027-01-17T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9361,7 +9003,7 @@
      "end": "2027-01-21T19:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9369,7 +9011,7 @@
      "end": "2027-01-24T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9377,7 +9019,7 @@
      "end": "2027-01-28T19:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     },
     {
@@ -9385,7 +9027,7 @@
      "end": "2027-01-31T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:25+02:00",
+     "checked_at": "2027-01-02T06:32:30+02:00",
      "note": ""
     }
    ]
@@ -9424,7 +9066,7 @@
      "end": "2027-01-05T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9432,7 +9074,7 @@
      "end": "2027-01-09T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9440,7 +9082,7 @@
      "end": "2027-01-10T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9448,7 +9090,7 @@
      "end": "2027-01-16T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9456,7 +9098,7 @@
      "end": "2027-01-17T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9464,7 +9106,7 @@
      "end": "2027-01-23T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9472,7 +9114,7 @@
      "end": "2027-01-24T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9480,7 +9122,7 @@
      "end": "2027-01-30T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     },
     {
@@ -9488,10 +9130,82 @@
      "end": "2027-01-31T11:05:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:57+02:00",
+     "checked_at": "2027-01-02T06:33:04+02:00",
      "note": ""
     }
    ]
+  },
+  {
+   "id": "madagaskari-the-musical-westside-2026",
+   "title": "Μαδαγασκάρη the musical",
+   "category": "theatre",
+   "venue": "West Side Theater (Εκθεσιακό Κέντρο Περιστερίου)",
+   "address": "Δωδεκανήσου 106, Περιστέρι",
+   "area": "west",
+   "ages": {
+    "min": null,
+    "max": null,
+    "text": "δεν αναφέρεται",
+    "source": "unknown"
+   },
+   "price": {
+    "text": "15€ - 40€",
+    "min": 15,
+    "max": 40,
+    "free": false
+   },
+   "booking_url": "https://www.more.com/gr-el/tickets/theater/children/madagaskari-the-musical/",
+   "source_url": "https://www.athinorama.gr/theatre/performance/madagaskari_the_musical-11000806/",
+   "description": "Μιούζικαλ βασισμένο στην ταινία animation Μαδαγασκάρη, με τον Αλέξ, τον Μάρτι, τη Γκλόρια και τον Μέλμαν σε μια νέα τρελή περιπέτεια.",
+   "tags": [
+    "θέατρο",
+    "μιούζικαλ",
+    "χριστούγεννα"
+   ],
+   "sessions": [
+    {
+     "start": "2027-01-05T15:00:00+02:00",
+     "end": "2027-01-05T17:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:12:29+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-05T19:00:00+02:00",
+     "end": "2027-01-05T21:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:12:29+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T15:00:00+02:00",
+     "end": "2027-01-06T17:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:12:29+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-06T19:00:00+02:00",
+     "end": "2027-01-06T21:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:12:29+02:00",
+     "note": ""
+    },
+    {
+     "start": "2027-01-10T12:00:00+02:00",
+     "end": "2027-01-10T14:00:00+02:00",
+     "status": "unknown",
+     "status_text": "διαθεσιμότητα: βλ. πηγή",
+     "checked_at": "2026-12-28T09:12:29+02:00",
+     "note": ""
+    }
+   ],
+   "image": "https://www.athinorama.gr/lmnts/events/theatre/11000806/list.jpg",
+   "organizer": ""
   },
   {
    "id": "inst-snfcc-org-apo-ton-ilio-sta-asteria-zografizontas-me-to-fos",
@@ -9525,7 +9239,7 @@
      "end": "2027-01-05T19:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -9533,7 +9247,7 @@
      "end": "2027-01-30T21:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9571,7 +9285,7 @@
      "end": "2027-01-06T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9609,7 +9323,7 @@
      "end": "2027-01-06T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9647,7 +9361,7 @@
      "end": "2027-01-06T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -9735,7 +9449,7 @@
      "end": "2027-01-06T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9743,7 +9457,7 @@
      "end": "2027-01-09T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9751,7 +9465,7 @@
      "end": "2027-01-10T18:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9759,7 +9473,7 @@
      "end": "2027-01-14T18:40:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9767,7 +9481,7 @@
      "end": "2027-01-16T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9775,7 +9489,7 @@
      "end": "2027-01-17T18:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9783,7 +9497,7 @@
      "end": "2027-01-21T18:40:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9791,7 +9505,7 @@
      "end": "2027-01-23T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9799,7 +9513,7 @@
      "end": "2027-01-24T18:50:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9807,7 +9521,7 @@
      "end": "2027-01-28T18:40:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9815,7 +9529,7 @@
      "end": "2027-01-30T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     },
     {
@@ -9823,7 +9537,7 @@
      "end": "2027-01-31T18:50:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:43+02:00",
+     "checked_at": "2027-01-02T06:32:49+02:00",
      "note": ""
     }
    ]
@@ -9862,7 +9576,7 @@
      "end": "2027-01-06T20:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9870,7 +9584,7 @@
      "end": "2027-01-09T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9878,7 +9592,7 @@
      "end": "2027-01-10T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9886,7 +9600,7 @@
      "end": "2027-01-13T19:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9894,7 +9608,7 @@
      "end": "2027-01-16T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9902,7 +9616,7 @@
      "end": "2027-01-17T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9910,7 +9624,7 @@
      "end": "2027-01-20T19:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9918,7 +9632,7 @@
      "end": "2027-01-23T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9926,7 +9640,7 @@
      "end": "2027-01-24T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9934,7 +9648,7 @@
      "end": "2027-01-27T19:50:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9942,7 +9656,7 @@
      "end": "2027-01-30T15:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     },
     {
@@ -9950,7 +9664,7 @@
      "end": "2027-01-31T14:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:37+02:00",
+     "checked_at": "2027-01-02T06:32:42+02:00",
      "note": ""
     }
    ]
@@ -9987,7 +9701,7 @@
      "end": "2027-01-06T22:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -9995,7 +9709,7 @@
      "end": "2027-01-06T22:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10033,7 +9747,7 @@
      "end": "2027-01-09T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10041,7 +9755,7 @@
      "end": "2027-01-09T19:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10049,7 +9763,7 @@
      "end": "2027-01-10T18:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10057,7 +9771,7 @@
      "end": "2027-01-31T16:45:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10095,7 +9809,7 @@
      "end": "2027-01-09T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10103,7 +9817,7 @@
      "end": "2027-01-16T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10111,7 +9825,7 @@
      "end": "2027-01-23T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10119,7 +9833,7 @@
      "end": "2027-01-30T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ]
@@ -10156,7 +9870,7 @@
      "end": "2027-01-09T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10164,7 +9878,7 @@
      "end": "2027-01-16T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10172,7 +9886,7 @@
      "end": "2027-01-23T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -10180,7 +9894,7 @@
      "end": "2027-01-30T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ]
@@ -10217,7 +9931,7 @@
      "end": "2027-01-09T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10253,7 +9967,7 @@
      "end": "2027-01-09T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10261,7 +9975,7 @@
      "end": "2027-01-10T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10269,7 +9983,7 @@
      "end": "2027-01-10T15:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10277,7 +9991,7 @@
      "end": "2027-01-16T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10285,7 +9999,7 @@
      "end": "2027-01-17T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10293,7 +10007,7 @@
      "end": "2027-01-17T15:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10301,7 +10015,7 @@
      "end": "2027-01-23T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10309,7 +10023,7 @@
      "end": "2027-01-24T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10317,7 +10031,7 @@
      "end": "2027-01-24T15:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10325,7 +10039,7 @@
      "end": "2027-01-30T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10333,7 +10047,7 @@
      "end": "2027-01-31T12:50:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     },
     {
@@ -10341,7 +10055,7 @@
      "end": "2027-01-31T15:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:26+02:00",
+     "checked_at": "2027-01-02T06:31:27+02:00",
      "note": "Θέατρο Άλφα, Αθήνα · Το Ξενοδοχείο των Συναισθημάτων | Το Παγκόσμιο Best Seller της Lidia Brankovic στην Ελλάδα"
     }
    ],
@@ -10379,7 +10093,7 @@
      "end": "2027-01-09T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:18+02:00",
      "note": "Ελληνικός Κόσμος - Αίθ. Ιφιγένεια 2, Ταύρος · Το Γκρούφαλο Αθήνα"
     },
     {
@@ -10387,7 +10101,7 @@
      "end": "2027-01-16T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:18+02:00",
      "note": "Ελληνικός Κόσμος - Αίθ. Ιφιγένεια 2, Ταύρος · Το Γκρούφαλο Αθήνα"
     },
     {
@@ -10395,7 +10109,7 @@
      "end": "2027-01-23T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:18+02:00",
      "note": "Ελληνικός Κόσμος - Αίθ. Ιφιγένεια 2, Ταύρος · Το Γκρούφαλο Αθήνα"
     },
     {
@@ -10403,7 +10117,7 @@
      "end": "2027-01-30T13:10:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:18+02:00",
      "note": "Ελληνικός Κόσμος - Αίθ. Ιφιγένεια 2, Ταύρος · Το Γκρούφαλο Αθήνα"
     }
    ],
@@ -10443,7 +10157,7 @@
      "end": "2027-01-09T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10451,7 +10165,7 @@
      "end": "2027-01-10T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10459,7 +10173,7 @@
      "end": "2027-01-16T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10467,7 +10181,7 @@
      "end": "2027-01-17T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10475,7 +10189,7 @@
      "end": "2027-01-23T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10483,7 +10197,7 @@
      "end": "2027-01-24T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10491,7 +10205,7 @@
      "end": "2027-01-30T13:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     },
     {
@@ -10499,7 +10213,7 @@
      "end": "2027-01-31T18:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:06+02:00",
+     "checked_at": "2027-01-02T06:32:08+02:00",
      "note": ""
     }
    ]
@@ -10607,7 +10321,7 @@
      "end": "2027-01-10T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10645,7 +10359,7 @@
      "end": "2027-01-10T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10683,7 +10397,7 @@
      "end": "2027-01-10T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -10722,7 +10436,7 @@
      "end": "2027-01-10T12:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:37+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": "Αν τα όνειρα πετούσαν… Ζωγραφίζοντας με τον Μαρκ Σαγκάλ"
     }
    ],
@@ -10762,7 +10476,7 @@
      "end": "2027-01-10T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:56+02:00",
+     "checked_at": "2027-01-02T06:31:56+02:00",
      "note": ""
     },
     {
@@ -10770,7 +10484,7 @@
      "end": "2027-01-17T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:56+02:00",
+     "checked_at": "2027-01-02T06:31:56+02:00",
      "note": ""
     },
     {
@@ -10778,7 +10492,7 @@
      "end": "2027-01-24T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:56+02:00",
+     "checked_at": "2027-01-02T06:31:56+02:00",
      "note": ""
     },
     {
@@ -10786,7 +10500,7 @@
      "end": "2027-01-31T12:15:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:56+02:00",
+     "checked_at": "2027-01-02T06:31:56+02:00",
      "note": ""
     }
    ]
@@ -10823,7 +10537,7 @@
      "end": "2027-01-10T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     },
     {
@@ -10831,7 +10545,7 @@
      "end": "2027-01-17T12:30:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:35+02:00",
      "note": "Θέατρο σκιών Παναγιώτη Χατζηαναγνώστου - Το Στέκι του Καραγκιόζη, Κορυδαλλός"
     }
    ],
@@ -10933,7 +10647,7 @@
      "end": "2027-01-10T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:17+02:00",
      "note": ""
     },
     {
@@ -10941,7 +10655,7 @@
      "end": "2027-01-17T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:17+02:00",
      "note": ""
     },
     {
@@ -10949,7 +10663,7 @@
      "end": "2027-01-24T13:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:19+02:00",
+     "checked_at": "2027-01-02T06:31:17+02:00",
      "note": ""
     }
    ],
@@ -10989,7 +10703,7 @@
      "end": "2027-01-10T16:30:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:14+02:00",
+     "checked_at": "2027-01-02T06:32:16+02:00",
      "note": ""
     },
     {
@@ -10997,7 +10711,7 @@
      "end": "2027-01-16T12:30:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:14+02:00",
+     "checked_at": "2027-01-02T06:32:16+02:00",
      "note": ""
     }
    ]
@@ -11034,7 +10748,7 @@
      "end": "2027-01-14T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -11074,7 +10788,7 @@
      "end": "2027-01-14T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:32+02:00",
+     "checked_at": "2027-01-02T06:32:36+02:00",
      "note": ""
     },
     {
@@ -11082,7 +10796,7 @@
      "end": "2027-01-21T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:32+02:00",
+     "checked_at": "2027-01-02T06:32:36+02:00",
      "note": ""
     },
     {
@@ -11090,7 +10804,7 @@
      "end": "2027-01-28T21:00:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:32:32+02:00",
+     "checked_at": "2027-01-02T06:32:36+02:00",
      "note": ""
     }
    ]
@@ -11127,7 +10841,7 @@
      "end": "2027-01-14T23:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:36+02:00",
+     "checked_at": "2027-01-02T06:31:34+02:00",
      "note": ""
     }
    ]
@@ -11164,7 +10878,7 @@
      "end": "2027-01-15T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     },
     {
@@ -11172,7 +10886,7 @@
      "end": "2027-01-29T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ]
@@ -11211,7 +10925,7 @@
      "end": "2027-01-16T16:00:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:31:51+02:00",
+     "checked_at": "2027-01-02T06:31:50+02:00",
      "note": ""
     }
    ]
@@ -11285,7 +10999,7 @@
      "end": "2027-01-16T19:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:25+02:00",
      "note": ""
     },
     {
@@ -11293,7 +11007,7 @@
      "end": "2027-01-17T13:20:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:27+02:00",
+     "checked_at": "2027-01-02T06:31:25+02:00",
      "note": "Cinemax 3, Κηφισιά"
     }
    ],
@@ -11332,7 +11046,7 @@
      "end": "2027-01-17T11:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:16+02:00",
+     "checked_at": "2027-01-02T06:33:23+02:00",
      "note": ""
     }
    ],
@@ -11372,7 +11086,7 @@
      "end": "2027-01-17T12:30:00+02:00",
      "status": "few",
      "status_text": "MEDIUM",
-     "checked_at": "2027-01-01T06:32:12+02:00",
+     "checked_at": "2027-01-02T06:32:14+02:00",
      "note": ""
     }
    ]
@@ -11410,7 +11124,7 @@
      "end": "2027-01-17T12:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα · Τα χέρια της οικογένειας"
     },
     {
@@ -11418,7 +11132,7 @@
      "end": "2027-01-17T14:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα · Τα χέρια της οικογένειας"
     },
     {
@@ -11426,7 +11140,7 @@
      "end": "2027-01-24T12:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα · Τα χέρια της οικογένειας"
     },
     {
@@ -11434,7 +11148,7 @@
      "end": "2027-01-31T12:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα · Τα χέρια της οικογένειας"
     },
     {
@@ -11442,7 +11156,7 @@
      "end": "2027-01-31T14:30:00+02:00",
      "status": "sold_out",
      "status_text": "Sold out",
-     "checked_at": "2027-01-01T06:31:20+02:00",
+     "checked_at": "2027-01-02T06:31:19+02:00",
      "note": "Ελληνικό Παιδικό Μουσείο, Αθήνα · Τα χέρια της οικογένειας"
     }
    ],
@@ -11480,7 +11194,7 @@
      "end": "2027-01-17T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:34+02:00",
      "note": ""
     },
     {
@@ -11488,7 +11202,7 @@
      "end": "2027-01-24T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:34+02:00",
      "note": ""
     },
     {
@@ -11496,7 +11210,7 @@
      "end": "2027-01-31T12:50:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:35+02:00",
+     "checked_at": "2027-01-02T06:31:34+02:00",
      "note": ""
     }
    ]
@@ -11534,7 +11248,7 @@
      "end": "2027-01-17T13:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:17+02:00",
+     "checked_at": "2027-01-02T06:33:24+02:00",
      "note": ""
     },
     {
@@ -11542,7 +11256,7 @@
      "end": "2027-01-24T13:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:17+02:00",
+     "checked_at": "2027-01-02T06:33:24+02:00",
      "note": ""
     }
    ],
@@ -11581,7 +11295,7 @@
      "end": "2027-01-17T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:17+02:00",
+     "checked_at": "2027-01-02T06:33:25+02:00",
      "note": ""
     },
     {
@@ -11589,7 +11303,7 @@
      "end": "2027-01-24T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:17+02:00",
+     "checked_at": "2027-01-02T06:33:25+02:00",
      "note": ""
     },
     {
@@ -11597,7 +11311,7 @@
      "end": "2027-01-31T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:17+02:00",
+     "checked_at": "2027-01-02T06:33:25+02:00",
      "note": ""
     }
    ],
@@ -11636,7 +11350,7 @@
      "end": "2027-01-17T14:00:00+02:00",
      "status": "available",
      "status_text": "10€",
-     "checked_at": "2027-01-01T06:31:21+02:00",
+     "checked_at": "2027-01-02T06:31:20+02:00",
      "note": ""
     }
    ]
@@ -11675,7 +11389,7 @@
      "end": "2027-01-17T17:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:43+02:00",
+     "checked_at": "2027-01-02T06:31:41+02:00",
      "note": ""
     }
    ]
@@ -11712,7 +11426,7 @@
      "end": "2027-01-18T21:30:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -11830,7 +11544,7 @@
      "end": "2027-01-23T12:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:18+02:00",
+     "checked_at": "2027-01-02T06:33:25+02:00",
      "note": ""
     }
    ],
@@ -11870,7 +11584,7 @@
      "end": "2027-01-23T17:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:58+02:00",
+     "checked_at": "2027-01-02T06:31:58+02:00",
      "note": ""
     }
    ]
@@ -11994,7 +11708,7 @@
      "end": "2027-01-24T21:00:00+02:00",
      "status": "unknown",
      "status_text": "η ώρα δεν αναφέρεται στη σελίδα — επιβεβαίωσε την ώρα στην πηγή",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -12033,7 +11747,7 @@
      "end": "2027-01-24T11:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:18+02:00",
+     "checked_at": "2027-01-02T06:33:26+02:00",
      "note": ""
     }
    ],
@@ -12111,7 +11825,7 @@
      "end": "2027-01-24T17:45:00+02:00",
      "status": "available",
      "status_text": "",
-     "checked_at": "2027-01-01T06:31:59+02:00",
+     "checked_at": "2027-01-02T06:31:59+02:00",
      "note": ""
     }
    ]
@@ -12149,7 +11863,7 @@
      "end": "2027-01-24T17:00:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:19+02:00",
+     "checked_at": "2027-01-02T06:33:26+02:00",
      "note": ""
     }
    ],
@@ -12187,7 +11901,7 @@
      "end": "2027-01-30T04:00:00+02:00",
      "status": "unknown",
      "status_text": "",
-     "checked_at": "2027-01-01T06:39:05+02:00",
+     "checked_at": "2027-01-02T06:39:38+02:00",
      "note": ""
     }
    ],
@@ -12226,7 +11940,7 @@
      "end": "2027-01-31T11:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:20+02:00",
+     "checked_at": "2027-01-02T06:33:27+02:00",
      "note": ""
     },
     {
@@ -12234,7 +11948,7 @@
      "end": "2027-01-31T13:30:00+02:00",
      "status": "unknown",
      "status_text": "διαθεσιμότητα: βλ. πηγή",
-     "checked_at": "2027-01-01T06:33:20+02:00",
+     "checked_at": "2027-01-02T06:33:27+02:00",
      "note": ""
     }
    ],
